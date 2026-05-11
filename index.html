@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FanMeet — Más que un show, una conexión. Comunidades privadas para cada recital." />
+  <title>FanMeet — Más que un show, una conexión</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Principal">
+      <a href="#inicio" class="navbar__logo">FanMeet</a>
+      <button type="button" class="navbar__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+      <div class="navbar__menu" id="navMenu">
+        <ul class="navbar__links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#funcionalidades">Funcionalidades</a></li>
+          <li><a href="#comunidad">Comunidad</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary btn--sm navbar__cta">Unirme</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio">
+      <div class="hero__blobs" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="blob blob--4"></span>
+        <span class="blob blob--5"></span>
+      </div>
+      <div class="hero__mesh" aria-hidden="true"></div>
+      <div class="container hero__grid hero__stage">
+        <div class="hero__content reveal" data-reveal>
+          <p class="hero__tagline">Más que un show, una conexión.</p>
+          <h1 class="hero__title">Viví los recitales acompañado.</h1>
+          <p class="hero__lead">
+            FanMeet convierte cada concierto en una comunidad privada donde los asistentes pueden conectarse antes, durante y después del show.
+          </p>
+          <p class="hero__desc">
+            Un espacio exclusivo con tu entrada: conocé fans, organizá previas y afters, y viví la música en comunidad.
+          </p>
+          <div class="hero__actions">
+            <a href="#funcionalidades" class="btn btn--primary">Explorar eventos</a>
+            <a href="#comunidad" class="btn btn--ghost">Ver comunidad</a>
+          </div>
+        </div>
+        <div class="hero__visual reveal reveal--delay" data-reveal>
+          <div class="phone-mockup">
+            <div class="phone-mockup__frame">
+              <div class="phone-mockup__notch"></div>
+              <div class="phone-mockup__screen">
+                <div class="app-ui">
+                  <div class="app-ui__header">
+                    <span class="app-ui__dot"></span>
+                    <span class="app-ui__title">Tu show · Hoy</span>
+                  </div>
+                  <div class="app-ui__card app-ui__card--event">
+                    <div class="app-ui__thumb"></div>
+                    <div>
+                      <strong>Arena 20:30</strong>
+                      <small>124 fans conectados</small>
+                    </div>
+                  </div>
+                  <div class="app-ui__chips">
+                    <span>Previa</span>
+                    <span>After</span>
+                    <span>Info</span>
+                  </div>
+                  <div class="app-ui__list">
+                    <div class="app-ui__row"></div>
+                    <div class="app-ui__row"></div>
+                    <div class="app-ui__row"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="float-card float-card--1">
+            <span class="float-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <div>
+              <strong>+12</strong>
+              <span>en tu previa</span>
+            </div>
+          </div>
+          <div class="float-card float-card--2">
+            <span class="float-card__pulse"></span>
+            <span>Chat en vivo</span>
+          </div>
+          <div class="float-card float-card--3">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+            <span>Playlist grupal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EL PROBLEMA ========== -->
+    <section class="section section--problem" id="problema">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">El contexto</span>
+          <h2 class="section__title">Ir a un recital no debería sentirse solo</h2>
+          <p class="section__subtitle">Hoy la experiencia en vivo se fragmenta antes de empezar.</p>
+        </header>
+        <div class="problem-grid">
+          <article class="info-card reveal" data-reveal>
+            <div class="info-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Info dispersa</h3>
+            <p>Horarios, accesos y tips mezclados entre chats, historias y foros que no son del evento.</p>
+          </article>
+          <article class="info-card reveal" data-reveal>
+            <div class="info-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Sin compañía</h3>
+            <p>Muchas personas quieren ir pero no encuentran con quién compartir previa, viaje o salida.</p>
+          </article>
+          <article class="info-card reveal" data-reveal>
+            <div class="info-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Sin espacio propio</h3>
+            <p>No existe un lugar pensado para conectar solo a quienes van al mismo recital, con contexto real.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LA SOLUCIÓN ========== -->
+    <section class="section section--solution" id="solucion">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow section__eyebrow--light">La solución</span>
+          <h2 class="section__title">FanMeet une la música y a la gente</h2>
+          <p class="section__subtitle section__subtitle--muted">Una comunidad privada por evento, desde que comprás la entrada.</p>
+        </header>
+        <div class="solution-timeline">
+          <div class="solution-step reveal" data-reveal>
+            <div class="solution-step__marker">1</div>
+            <div class="solution-step__body">
+              <h3>Descubrimiento</h3>
+              <p>Explorá recitales y enterate qué comunidad se arma alrededor de cada fecha.</p>
+              <div class="mini-ui mini-ui--discover" aria-hidden="true">
+                <div class="mini-ui__bar"></div>
+                <div class="mini-ui__tiles"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="solution-step reveal" data-reveal>
+            <div class="solution-step__marker">2</div>
+            <div class="solution-step__body">
+              <h3>Acceso con código</h3>
+              <p>Tu entrada trae un código exclusivo: solo quien va entra al grupo del show.</p>
+              <div class="mini-ui mini-ui--code" aria-hidden="true">
+                <span class="mini-ui__code">FM-8K2-PLV</span>
+                <span class="mini-ui__check">✓</span>
+              </div>
+            </div>
+          </div>
+          <div class="solution-step reveal" data-reveal>
+            <div class="solution-step__marker">3</div>
+            <div class="solution-step__body">
+              <h3>Comunidad & encuentros</h3>
+              <p>Chats, juntadas, previas y afters coordinados con quienes viven el mismo momento que vos.</p>
+              <div class="mini-ui mini-ui--meet" aria-hidden="true">
+                <div class="mini-ui__avatars"><span></span><span></span><span></span></div>
+                <span class="mini-ui__pill">Previa 19:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <ul class="solution-tags reveal" data-reveal>
+          <li>Grupos exclusivos</li>
+          <li>Organización simple</li>
+          <li>Conexión real entre fans</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== FUNCIONALIDADES ========== -->
+    <section class="section section--features" id="funcionalidades">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">Funcionalidades</span>
+          <h2 class="section__title">Todo lo que necesitás alrededor del show</h2>
+        </header>
+        <div class="features-grid">
+          <article class="feature-card reveal" data-reveal>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3>Explorar recitales</h3>
+            <p>Navegá fechas, venues y ondas para encontrar tu próximo show con contexto social.</p>
+          </article>
+          <article class="feature-card reveal" data-reveal>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Grupos privados</h3>
+            <p>Espacios cerrados por evento: la conversación es solo entre quienes van a ese recital.</p>
+          </article>
+          <article class="feature-card reveal" data-reveal>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Crear encuentros</h3>
+            <p>Proponé previas, afters o puntos de encuentro y sumá gente con un toque.</p>
+          </article>
+          <article class="feature-card reveal" data-reveal>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Chat entre asistentes</h3>
+            <p>Coordinación rápida, buena onda y datos útiles sin ruido de otros eventos.</p>
+          </article>
+          <article class="feature-card reveal" data-reveal>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3>Recomendaciones</h3>
+            <p>Sugerencias según tus gustos y la energía de la comunidad del show.</p>
+          </article>
+          <article class="feature-card reveal" data-reveal>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Comunidad por evento</h3>
+            <p>Cada recital es su propio mundo: identidad, memes y momentos compartidos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CÓMO FUNCIONA ========== -->
+    <section class="section section--how" id="como-funciona">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">Cómo funciona</span>
+          <h2 class="section__title">Tres pasos. Una experiencia.</h2>
+        </header>
+        <div class="how-timeline">
+          <div class="how-line" aria-hidden="true"></div>
+          <div class="how-step reveal" data-reveal>
+            <span class="how-step__num">1</span>
+            <h3>Comprás tu entrada</h3>
+            <p>Elegís el show y listo: tu acceso es la llave a la comunidad.</p>
+          </div>
+          <div class="how-step reveal" data-reveal>
+            <span class="how-step__num">2</span>
+            <h3>Ingresás con un código exclusivo</h3>
+            <p>Activás FanMeet con el código que recibís al comprar. Privado y simple.</p>
+          </div>
+          <div class="how-step reveal" data-reveal>
+            <span class="how-step__num">3</span>
+            <h3>Te conectás con personas del mismo recital</h3>
+            <p>Organizás, charlás y vivís el show acompañado.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VISIÓN Y MISIÓN ========== -->
+    <section class="section section--vision" id="vision">
+      <div class="container">
+        <div class="vision-panel reveal" data-reveal>
+          <div class="vision-panel__intro">
+            <span class="section__eyebrow">Por qué existe FanMeet</span>
+            <p class="vision-panel__lead">
+              Creemos que la música en vivo brilla cuando se comparte: risas antes del primer acorde, abrazos después del bis, historias que solo entiende quien estuvo ahí.
+            </p>
+          </div>
+          <div class="vision-cards">
+            <div class="vision-card">
+              <span class="vision-card__label">Misión</span>
+              <blockquote class="vision-card__quote">Conectar personas a través de la música en vivo.</blockquote>
+            </div>
+            <div class="vision-card vision-card--accent">
+              <span class="vision-card__label">Visión</span>
+              <blockquote class="vision-card__quote">Ser la plataforma líder en experiencias musicales sociales.</blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COMUNIDAD ========== -->
+    <section class="section section--community" id="comunidad">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">Comunidad</span>
+          <h2 class="section__title">La escena ya se está moviendo</h2>
+          <p class="section__subtitle">Fans reales, encuentros reales, misma pasión.</p>
+        </header>
+        <div class="community-layout reveal" data-reveal>
+          <div class="community-stats">
+            <div class="stat-card">
+              <span class="stat-card__value" data-count="5000">+5K</span>
+              <span class="stat-card__label">usuarios</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">+120</span>
+              <span class="stat-card__label">recitales</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">+800</span>
+              <span class="stat-card__label">encuentros organizados</span>
+            </div>
+          </div>
+          <div class="community-social">
+            <div class="avatar-stack" aria-hidden="true">
+              <span class="avatar-stack__item" style="--i:0"></span>
+              <span class="avatar-stack__item" style="--i:1"></span>
+              <span class="avatar-stack__item" style="--i:2"></span>
+              <span class="avatar-stack__item" style="--i:3"></span>
+              <span class="avatar-stack__item" style="--i:4"></span>
+            </div>
+            <div class="community-mini">
+              <div class="community-mini__card">
+                <strong>Previa Palermo</strong>
+                <span>18 personas · Hoy</span>
+              </div>
+              <div class="community-mini__card community-mini__card--accent">
+                <strong>After oficial fan</strong>
+                <span>Coordinado en el chat</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section class="section section--contact" id="contacto">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-intro reveal" data-reveal>
+            <span class="section__eyebrow">Contacto</span>
+            <h2 class="section__title">Hablemos de tu próximo show</h2>
+            <p class="contact-intro__text">¿Sos fan, productor o venue? Dejanos un mensaje y te respondemos pronto.</p>
+          </div>
+          <form class="contact-form reveal" data-reveal id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" />
+              <span class="form-error" id="errorNombre" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="hola@ejemplo.com" />
+              <span class="form-error" id="errorEmail" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos en qué te podemos ayudar"></textarea>
+              <span class="form-error" id="errorMensaje" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Enviar mensaje</button>
+            <p class="form-success" id="formSuccess" hidden role="status">¡Listo! Recibimos tu mensaje. Te vamos a contactar pronto.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a href="#inicio" class="site-footer__logo">FanMeet</a>
+      <nav class="site-footer__nav" aria-label="Pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#comunidad">Comunidad</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="site-footer__social">
+        <a href="#" class="social-link" aria-label="Instagram">IG</a>
+        <a href="#" class="social-link" aria-label="Twitter">X</a>
+        <a href="#" class="social-link" aria-label="TikTok">TT</a>
+      </div>
+      <p class="site-footer__copy">&copy; <span id="year"></span> FanMeet. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
